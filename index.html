@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEAVV — WhatsApp-Based Guest Coordination for Wedding Planners</title>
+  <meta name="description"
+    content="Guests stay on WhatsApp. Your team stays on top of everything. WEAVV turns guest conversations into structured records, live manifests and actionable coordination tasks for wedding planners.">
+
+  <!-- Google Fonts: Luxury Editorial Serif & Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- ========================================================================
+       GLOBAL HEADER
+       ======================================================================== -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo" aria-label="WEAVV Home">
+        <span>WEAVV</span><span class="dot"></span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#problem" class="nav-link">The Problem</a>
+        <a href="#how-it-works" class="nav-link">How It Works &amp; Capabilities</a>
+        <a href="#console" class="nav-link">Command Center</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm open-contact-modal" id="header-contact-btn">
+          Contact us
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Open mobile menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="#" class="brand-logo">WEAVV<span class="dot"></span></a>
+        <button type="button" class="mobile-close-btn" aria-label="Close mobile menu"
+          style="background:none;border:none;cursor:pointer;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#problem" class="mobile-nav-link">The Problem</a></li>
+        <li><a href="#how-it-works" class="mobile-nav-link">How It Works &amp; Capabilities</a></li>
+        <li><a href="#console" class="mobile-nav-link">Command Center</a></li>
+        <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <button type="button" class="btn btn-primary open-contact-modal" style="width: 100%;">
+        Contact us
+      </button>
+    </div>
+  </aside>
+
+  <!-- Fixed Minimalist Section Progress Rail (Desktop Only) -->
+  <nav class="site-progress-rail" aria-label="Section Navigation">
+    <a href="#hero" class="progress-rail-item active" data-section="hero" aria-label="01 Hero">
+      <span class="progress-indicator-dot"></span>
+      <span class="progress-tooltip">01 Hero</span>
+    </a>
+    <a href="#problem" class="progress-rail-item" data-section="problem" aria-label="02 Problem">
+      <span class="progress-indicator-dot"></span>
+      <span class="progress-tooltip">02 Problem</span>
+    </a>
+    <a href="#how-it-works" class="progress-rail-item" data-section="how-it-works" aria-label="03 Engine">
+      <span class="progress-indicator-dot"></span>
+      <span class="progress-tooltip">03 Engine</span>
+    </a>
+    <a href="#console" class="progress-rail-item" data-section="console" aria-label="04 Command">
+      <span class="progress-indicator-dot"></span>
+      <span class="progress-tooltip">04 Command</span>
+    </a>
+    <a href="#contact" class="progress-rail-item" data-section="contact" aria-label="05 Contact">
+      <span class="progress-indicator-dot"></span>
+      <span class="progress-tooltip">05 Contact</span>
+    </a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ======================================================================
+         SECTION 1: HERO (Focused Value Proposition & Call to Action)
+         ====================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-centered-container">
+
+        <div class="hero-content-block">
+          <div class="eyebrow eyebrow-pill">
+            <span>Built for Wedding Planners</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Guests stay on WhatsApp.<br>
+            Your team stays <em>on top of everything.</em>
+          </h1>
+
+          <p class="hero-subhead">
+            WEAVV turns guest conversations into structured records, live manifests and actionable coordination tasks
+            for wedding planners.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg open-contact-modal">
+              Contact us
+            </button>
+            <a href="#problem" class="scroll-anchor-link">
+              <span>See how it works</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: THE PROBLEM (Approach 5: Visual as Problem Explanation)
+         ====================================================================== -->
+    <section class="problem-principles-section" id="problem">
+      <div class="container">
+
+        <!-- 2-Column Problem Grid (Left: Problem Narrative, Right: WhatsApp Chaos Feed) -->
+        <div class="problem-main-grid">
+          <!-- Left: Narrative & 3-Pillar Summary -->
+          <div class="problem-narrative-pane">
+            <div class="eyebrow eyebrow-pill">The Problem</div>
+            <h2 class="section-title">
+              The wedding looks effortless.<br>
+              <em>Keeping it that way isn't.</em>
+            </h2>
+            <p class="section-lead">
+              Guest coordination breaks down across people, channels and changes.
+            </p>
+
+            <!-- Problem Pillars -->
+            <div class="problem-pillars-strip">
+              <span class="problem-pillar-tag">Scattered information</span>
+              <span class="pillar-bullet">•</span>
+              <span class="problem-pillar-tag">Constant changes</span>
+              <span class="pillar-bullet">•</span>
+              <span class="problem-pillar-tag">Manual chasing</span>
+            </div>
+          </div>
+
+          <!-- Right: WhatsApp Feed Showing The Chaos -->
+          <div class="problem-wa-feed-wrapper">
+            <!-- WhatsApp Group Top Bar -->
+            <div class="wa-group-header">
+              <div class="wa-group-header-left">
+                <div class="wa-group-back-btn" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                  </svg>
+                </div>
+                <div class="wa-group-avatar">AM</div>
+                <div class="wa-group-title-info">
+                  <span class="wa-group-name">Aarav &amp; Meera Wedding — Guests</span>
+                  <span class="wa-group-participants">You, Rahul Mehta, Priya Shah, Kabir, +480 others</span>
+                </div>
+              </div>
+              <div class="wa-group-actions">
+                <button type="button" class="wa-group-action-btn" aria-label="Video Call">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                  </svg>
+                </button>
+                <button type="button" class="wa-group-action-btn" aria-label="Voice Call">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </button>
+                <button type="button" class="wa-group-action-btn" aria-label="More Options">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="1"></circle>
+                    <circle cx="12" cy="5" r="1"></circle>
+                    <circle cx="12" cy="19" r="1"></circle>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Group Chat Canvas -->
+            <div class="wa-group-canvas">
+              <div class="wa-date-divider-center">Today</div>
+
+              <!-- Message 1: Rahul Mehta -->
+              <div class="wa-group-msg-row">
+                <div class="wa-group-bubble">
+                  <span class="wa-sender-header wa-sender-rahul">Rahul Mehta</span>
+                  <p class="wa-msg-text">Hi! Flight update: 6E 521 DEL→UDR got delayed. We're now arriving on AI 642 at
+                    6:40 PM instead. Can driver Rajesh pick us up?</p>
+                  <div class="wa-msg-meta">
+                    <span>10:14 AM</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Message 2: Priya Shah -->
+              <div class="wa-group-msg-row">
+                <div class="wa-group-bubble">
+                  <span class="wa-sender-header wa-sender-priya">Priya Shah</span>
+                  <p class="wa-msg-text">Confirming for 4 of us! Dad and Mom require strictly Jain meals for all
+                    functions. Can we get ground floor rooms at Taj Lake?</p>
+                  <div class="wa-msg-meta">
+                    <span>10:16 AM</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Message 3: Kabir Sen (Voice Note) -->
+              <div class="wa-group-msg-row">
+                <div class="wa-group-bubble">
+                  <span class="wa-sender-header wa-sender-kabir">Kabir Sen (Dubai)</span>
+                  <div class="wa-voice-inner">
+                    <div class="voice-play-btn-green">▶</div>
+                    <div class="voice-wave-container">
+                      <div class="wave-segment" style="height:6px;"></div>
+                      <div class="wave-segment" style="height:14px;"></div>
+                      <div class="wave-segment" style="height:9px;"></div>
+                      <div class="wave-segment" style="height:18px;"></div>
+                      <div class="wave-segment" style="height:8px;"></div>
+                      <div class="wave-segment" style="height:16px;"></div>
+                      <div class="wave-segment" style="height:12px;"></div>
+                      <div class="wave-segment" style="height:17px;"></div>
+                      <div class="wave-segment" style="height:7px;"></div>
+                      <div class="wave-segment" style="height:14px;"></div>
+                      <div class="wave-segment" style="height:9px;"></div>
+                    </div>
+                    <span style="font-size:0.8rem;color:#667781;font-weight:600;">0:42</span>
+                  </div>
+                  <div class="wa-msg-meta">
+                    <span>10:18 AM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp Group Bottom Input Bar -->
+            <div class="wa-group-input-bar">
+              <div class="wa-input-pill-field">
+                <span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    style="opacity:0.6;">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                    <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                    <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                  </svg>
+                  Type a message...
+                </span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  style="opacity:0.6;">
+                  <path
+                    d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48">
+                  </path>
+                </svg>
+              </div>
+              <div class="wa-mic-round-btn" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Width First Principles Banner & Downward Transition -->
+        <div class="principles-full-banner">
+          <h3 class="principles-full-title">WhatsApp for guests. Control for your team.</h3>
+          <div class="principles-full-sub">
+            <p>Guests keep communicating naturally on WhatsApp.</p>
+            <p>WEAVV structures the details and surfaces recommendations for your planners.</p>
+          </div>
+
+          <a href="#how-it-works" class="principles-transition-arrow" aria-label="Scroll to How It Works">
+            <span>How It Works</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="12 19 5 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: THE OPERATIONAL ENGINE (From Messages to Planner Decisions)
+         ====================================================================== -->
+    <section class="how-it-works-section viewport-section" id="how-it-works">
+      <div class="container">
+
+        <!-- 1. Section Header -->
+        <div class="engine-header-block">
+          <div class="eyebrow eyebrow-pill">THE OPERATIONAL ENGINE</div>
+          <h2 class="engine-headline">From guest messages to planner decisions.</h2>
+          <p class="engine-subhead">WEAVV captures the details and brings recommendations directly to your team.</p>
+        </div>
+
+        <!-- 2. Main Visual Flow (4 Compact Continuous Stages) -->
+        <div class="engine-process-track">
+          <!-- 01 CONVERSATION -->
+          <div class="flow-stage-card">
+            <div class="stage-top-meta">
+              <span class="stage-num-badge">01</span>
+              <span class="stage-category-label">CONVERSATION</span>
+            </div>
+            <h3 class="stage-title">Guest message</h3>
+            <div class="stage-visual-box">
+              <div class="visual-wa-bubble">
+                "We’re arriving 15 Dec at 18:40. Need pickup."
+                <div class="visual-wa-meta">10:14 AM</div>
+              </div>
+            </div>
+            <div class="flow-arrow-connector" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 02 UNDERSTAND -->
+          <div class="flow-stage-card">
+            <div class="stage-top-meta">
+              <span class="stage-num-badge">02</span>
+              <span class="stage-category-label">UNDERSTAND</span>
+            </div>
+            <h3 class="stage-title">WEAVV extracts</h3>
+            <div class="stage-visual-box">
+              <div class="visual-chips-stack">
+                <span class="extracted-data-chip">15 Dec</span>
+                <span class="extracted-data-chip">18:40</span>
+                <span class="extracted-data-chip">Pickup</span>
+              </div>
+            </div>
+            <div class="flow-arrow-connector" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 03 ORGANIZE -->
+          <div class="flow-stage-card">
+            <div class="stage-top-meta">
+              <span class="stage-num-badge">03</span>
+              <span class="stage-category-label">ORGANIZE</span>
+            </div>
+            <h3 class="stage-title">Information structured</h3>
+            <div class="stage-visual-box">
+              <div class="visual-records-list">
+                <div class="record-sync-row">
+                  <span>Arrival</span>
+                  <span class="record-sync-status">15 Dec, 18:40</span>
+                </div>
+                <div class="record-sync-row">
+                  <span>Transfer</span>
+                  <span class="record-sync-status">Pickup Needed</span>
+                </div>
+              </div>
+            </div>
+            <div class="flow-arrow-connector" aria-hidden="true">→</div>
+          </div>
+
+          <!-- 04 ASSIST (Recommendation Surfaced for Human Decision) -->
+          <div class="flow-stage-card">
+            <div class="stage-top-meta">
+              <span class="stage-num-badge">04</span>
+              <span class="stage-category-label">ASSIST</span>
+            </div>
+            <h3 class="stage-title">Ready for review</h3>
+            <div class="stage-visual-box">
+              <div class="visual-assist-card">
+                <span class="assist-tag-label">TRANSFER CHANGE DETECTED</span>
+                <div class="assist-details-text">Arrival: 18:40 &bull; Suggested driver: Rajesh</div>
+                <div class="assist-btn-row">
+                  <button type="button" class="engine-btn-review">Review</button>
+                  <button type="button" class="engine-btn-confirm">Confirm</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Compact Capabilities Row (Interactive Inline Expansion) -->
+        <div class="engine-capabilities-row" role="region" aria-label="Engine Capabilities">
+          <div class="capability-chip-item" tabindex="0" role="button" aria-expanded="false" data-capability="guests">
+            <span class="capability-chip-dot"></span>
+            <span class="capability-chip-title">GUESTS</span>
+            <span class="capability-inline-drawer" aria-hidden="true">RSVPs &bull; Family Groups &bull; Dietary</span>
+          </div>
+          <div class="capability-chip-item" tabindex="0" role="button" aria-expanded="false" data-capability="travel">
+            <span class="capability-chip-dot"></span>
+            <span class="capability-chip-title">TRAVEL &amp; HOSPITALITY</span>
+            <span class="capability-inline-drawer" aria-hidden="true">Flights &bull; Transfers &bull; Hotels &bull; Manifests</span>
+          </div>
+          <div class="capability-chip-item" tabindex="0" role="button" aria-expanded="false" data-capability="comms">
+            <span class="capability-chip-dot"></span>
+            <span class="capability-chip-title">COMMUNICATION</span>
+            <span class="capability-inline-drawer" aria-hidden="true">Broadcasts &bull; Reminders &bull; FAQs</span>
+          </div>
+          <div class="capability-chip-item" tabindex="0" role="button" aria-expanded="false" data-capability="ops">
+            <span class="capability-chip-dot"></span>
+            <span class="capability-chip-title">OPERATIONS</span>
+            <span class="capability-inline-drawer" aria-hidden="true">Live Feed &bull; Driver Dispatch &bull; Task Logs</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: PLANNER COMMAND CENTER (Realistic Application Workspace)
+         ====================================================================== -->
+    <section class="console-section-wide viewport-section" id="console">
+      <div class="container">
+
+        <!-- 1. Section Header -->
+        <div class="console-header-wide">
+          <div class="eyebrow eyebrow-dark eyebrow-pill">PLANNER COMMAND CENTER</div>
+          <h2 class="section-title section-title-dark">
+            Your team sees what needs attention,<br>
+            <em>not the chaos behind it.</em>
+          </h2>
+          <p class="section-lead section-lead-dark">
+            Live guest changes, operational impact, and coordinator recommendations brought together in one command center.
+          </p>
+        </div>
+
+        <!-- 2. Realistic WEAVV Desktop Application Shell -->
+        <div class="weavv-app-window">
+
+          <!-- Window Top Bar -->
+          <div class="weavv-window-topbar">
+            <div class="window-controls-cluster">
+              <span class="window-dot dot-red"></span>
+              <span class="window-dot dot-yellow"></span>
+              <span class="window-dot dot-green"></span>
+              <span class="window-app-title">WEAVV Operations Workspace</span>
+            </div>
+
+            <div class="window-event-pill">
+              <span class="event-title-text">Aarav &amp; Meera</span>
+              <span class="event-sub-text">Destination Udaipur &bull; 4-Day Celebration</span>
+            </div>
+
+            <div class="window-user-meta">
+              <div class="window-live-indicator">
+                <span class="live-dot-pulse"></span> Live Sync
+              </div>
+              <div class="window-avatar-circle" title="Planner Profile">RP</div>
+            </div>
+          </div>
+
+          <!-- Main App Workspace Layout (Sidebar + Feed + Decision Detail) -->
+          <div class="weavv-app-body">
+
+            <!-- 1. Left Sidebar Navigation (Reduced & Laser-Focused) -->
+            <aside class="weavv-app-sidebar">
+              <div class="sidebar-brand-block">
+                <span class="sidebar-brand-name">WEAVV<span class="dot"></span></span>
+              </div>
+
+              <div class="sidebar-wedding-select" id="wedding-switcher-btn" role="button" tabindex="0" title="Click to switch celebration context">
+                <span class="wedding-select-label">ACTIVE CELEBRATION ▾</span>
+                <div class="wedding-select-box">
+                  <span class="wedding-active-name" id="app-wedding-name">Aarav &amp; Meera</span>
+                  <span class="wedding-active-location" id="app-wedding-loc">Udaipur, Dec 2026</span>
+                </div>
+              </div>
+
+              <nav class="sidebar-nav-menu" aria-label="Command Center Navigation">
+                <div class="sidebar-nav-item is-active" data-tab="changes">
+                  <span class="nav-item-icon">⚡</span>
+                  <span>Changes</span>
+                  <span class="sidebar-badge-count" id="badge-changes-count">3</span>
+                </div>
+                <div class="sidebar-nav-item" data-tab="inbox">
+                  <span class="nav-item-icon">💬</span>
+                  <span>Guest Inbox</span>
+                </div>
+                <div class="sidebar-nav-item" data-tab="travel">
+                  <span class="nav-item-icon">🚗</span>
+                  <span>Travel</span>
+                </div>
+                <div class="sidebar-nav-item" data-tab="guests">
+                  <span class="nav-item-icon">👥</span>
+                  <span>Guests (486)</span>
+                </div>
+              </nav>
+            </aside>
+
+            <!-- 2. Center Column: Attention & Incoming Change List -->
+            <div class="weavv-app-feed-pane">
+              <div class="feed-pane-header">
+                <div>
+                  <h3 class="feed-pane-title">NEEDS YOUR ATTENTION</h3>
+                  <span class="feed-pane-subtitle" id="feed-review-subtitle">9 changes today &bull; <strong id="pending-count-text" style="color:var(--gold-light);">3 need review</strong></span>
+                </div>
+                <div class="feed-filter-group" role="group" aria-label="Filter changes">
+                  <button type="button" class="feed-filter-btn is-active" data-filter="all">All</button>
+                  <button type="button" class="feed-filter-btn" data-filter="review">Pending</button>
+                  <button type="button" class="feed-filter-btn" data-filter="confirmed">Done</button>
+                </div>
+              </div>
+
+              <!-- Quick Search Input -->
+              <div class="feed-search-box">
+                <input type="text" class="feed-search-input" id="feed-search-input" placeholder="Search guests, flights, tags...">
+              </div>
+
+              <div class="feed-change-list" id="feed-change-list" role="list">
+                <!-- Change Row 1 (Selected/Active) -->
+                <div class="app-change-row is-selected" role="listitem" tabindex="0" data-change-id="rahul" data-status="review">
+                  <div class="change-row-header">
+                    <span class="change-guest-name">Rahul Mehta</span>
+                    <span class="change-time-meta">10:14 AM</span>
+                  </div>
+                  <div class="change-type-tag">Flight &amp; arrival changed</div>
+                  <p class="change-msg-snippet">"We're arriving 15 Dec at 18:40 instead..."</p>
+                  <div class="change-row-footer">
+                    <span class="app-status-badge badge-attention">Needs Review</span>
+                  </div>
+                </div>
+
+                <!-- Change Row 2 -->
+                <div class="app-change-row" role="listitem" tabindex="0" data-change-id="priya" data-status="review">
+                  <div class="change-row-header">
+                    <span class="change-guest-name">Priya Shah &amp; Family</span>
+                    <span class="change-time-meta">09:48 AM</span>
+                  </div>
+                  <div class="change-type-tag">Meal preference added</div>
+                  <p class="change-msg-snippet">"Confirming 4 guests. Need Jain meals."</p>
+                  <div class="change-row-footer">
+                    <span class="app-status-badge badge-attention">Needs Review</span>
+                  </div>
+                </div>
+
+                <!-- Change Row 3 -->
+                <div class="app-change-row" role="listitem" tabindex="0" data-change-id="kabir" data-status="review">
+                  <div class="change-row-header">
+                    <span class="change-guest-name">Kabir Sen</span>
+                    <span class="change-time-meta">Yesterday</span>
+                  </div>
+                  <div class="change-type-tag">Arrival information received</div>
+                  <p class="change-msg-snippet">"Arriving from Dubai with 6 family members."</p>
+                  <div class="change-row-footer">
+                    <span class="app-status-badge badge-attention">Needs Review</span>
+                  </div>
+                </div>
+
+                <!-- Change Row 4 (Resolved Row) -->
+                <div class="app-change-row is-resolved" role="listitem" tabindex="0" data-change-id="ananya" data-status="confirmed">
+                  <div class="change-row-header">
+                    <span class="change-guest-name">Ananya Roy</span>
+                    <span class="change-time-meta">Yesterday</span>
+                  </div>
+                  <div class="change-type-tag">Room block note</div>
+                  <p class="change-msg-snippet">"Late check-in requested for Lakeview Suite."</p>
+                  <div class="change-row-footer">
+                    <span class="app-status-badge badge-resolved">✓ Confirmed</span>
+                  </div>
+                </div>
+
+                <!-- Change Row 5 -->
+                <div class="app-change-row is-resolved" role="listitem" tabindex="0" data-change-id="vikram" data-status="confirmed">
+                  <div class="change-row-header">
+                    <span class="change-guest-name">Vikram Malhotra</span>
+                    <span class="change-time-meta">2d ago</span>
+                  </div>
+                  <div class="change-type-tag">RSVP Confirmed (2 Guests)</div>
+                  <p class="change-msg-snippet">"Confirmed for all 3 days, arriving with Natasha."</p>
+                  <div class="change-row-footer">
+                    <span class="app-status-badge badge-resolved">✓ Confirmed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Right Column: Selected Change Context & Human Decision Pane -->
+            <div class="weavv-app-detail-pane" id="weavv-main-detail-pane">
+
+              <!-- Selected Item Title Bar -->
+              <div class="detail-header-block">
+                <div>
+                  <div class="detail-category-eyebrow">SELECTED CHANGE</div>
+                  <h4 class="detail-guest-headline" id="detail-target-name">Rahul Mehta &bull; Flight &amp; Arrival Change</h4>
+                  <span class="detail-meta-text" id="detail-meta-text">Logged via WhatsApp &bull; 10:14 AM &bull; Udaipur International (UDR)</span>
+                </div>
+                <span class="detail-status-pill" id="detail-status-pill">Pending Planner Decision</span>
+              </div>
+
+              <!-- Compressed 3 Preparation Steps (WEAVV Prepares) -->
+              <div class="detail-prep-stack">
+                <!-- Step 1: Incoming Message -->
+                <div class="detail-compact-step">
+                  <span class="compact-step-tag">1. INCOMING MESSAGE</span>
+                  <div class="detail-wa-quote" id="detail-wa-quote">
+                    "We're arriving 15 Dec at 18:40 instead. Can you change our airport pickup?"
+                  </div>
+                </div>
+
+                <!-- Step 2: WEAVV Understands -->
+                <div class="detail-compact-step">
+                  <span class="compact-step-tag">2. WEAVV UNDERSTANDS</span>
+                  <div class="detail-entity-grid" id="detail-entity-grid">
+                    <div class="entity-cell">
+                      <span class="entity-lbl">Arrival</span>
+                      <span class="entity-val highlight-gold">15 Dec &bull; 18:40</span>
+                    </div>
+                    <div class="entity-cell">
+                      <span class="entity-lbl">Transfer</span>
+                      <span class="entity-val">Airport pickup required</span>
+                    </div>
+                    <div class="entity-cell">
+                      <span class="entity-lbl">Guests</span>
+                      <span class="entity-val">2 Adults</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 3: What It Affects -->
+                <div class="detail-compact-step">
+                  <span class="compact-step-tag">3. WHAT IT AFFECTS</span>
+                  <div class="detail-impact-box">
+                    <span class="panel-record-link" id="detail-record-link">Airport Transfer Manifest</span>
+                    <div class="impact-diff-inline">
+                      <span class="diff-val-old" id="detail-impact-old">14 Dec &bull; 18:40</span>
+                      <span class="impact-diff-arrow">&rarr;</span>
+                      <span class="diff-val-new highlight-gold" id="detail-impact-new">15 Dec &bull; 18:40</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Explicit Decision Boundary (WEAVV Prepares -> YOU DECIDE) -->
+              <div class="decision-boundary-strip" aria-hidden="true">
+                <div class="boundary-line"></div>
+                <div class="boundary-badge">
+                  <span class="boundary-system">WEAVV PREPARES</span>
+                  <span class="boundary-arrow">&rarr;</span>
+                  <span class="boundary-human">YOU DECIDE</span>
+                </div>
+                <div class="boundary-line"></div>
+              </div>
+
+              <!-- 5. Visual Climax: WEAVV SUGGESTS & PLANNER CONTROLS -->
+              <div class="detail-climax-card" id="detail-suggestion-panel">
+                <div class="climax-header-row">
+                  <div class="climax-title-group">
+                    <span class="climax-eyebrow">★ INTELLIGENCE RECOMMENDATION</span>
+                    <h5 class="climax-headline">WEAVV SUGGESTS</h5>
+                  </div>
+                  <span class="panel-ai-assistant-badge">Ready for Decision</span>
+                </div>
+
+                <div class="climax-suggestion-body">
+                  <div class="climax-main-entity">
+                    <span class="climax-driver-icon">🚗</span>
+                    <div class="climax-driver-info">
+                      <div class="climax-driver-title" id="detail-driver-val"><strong>Rajesh</strong> &bull; Innova Crysta (RJ 27 PA 4412)</div>
+                      <div class="climax-driver-reason" id="detail-reason-val">Available for revised 18:40 arrival slot at Gate 2</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Clear Planner Action Controls -->
+                <div class="climax-action-toolbar">
+                  <div class="planner-action-label">PLANNER ACTION:</div>
+                  <div class="action-buttons-wrap">
+                    <button type="button" class="app-btn-control btn-confirm" id="app-btn-confirm">
+                      Confirm
+                    </button>
+                    <button type="button" class="app-btn-control btn-edit" id="app-btn-edit">
+                      Edit driver ▾
+                    </button>
+                    <button type="button" class="app-btn-control btn-review" id="app-btn-review">
+                      Review change
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- 3. Bottom Takeaway Message -->
+        <p class="console-bottom-tagline">
+          WEAVV connects the dots in the background. Your team decides what happens next.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: FINAL CTA (Wide Vertical Split)
+         ====================================================================== -->
+    <section class="closing-section viewport-section" id="contact">
+      <div class="container">
+
+        <div class="closing-layout">
+          <!-- Left: Narrative & Reassurance (Clean & Human) -->
+          <div class="closing-narrative-box">
+            <div class="eyebrow eyebrow-pill">Get In Touch</div>
+            <h2>
+              Keep your guests on WhatsApp.<br>
+              Give your team the clarity to <em>stay in control.</em>
+            </h2>
+            <p class="closing-subhead">
+              Tell us how you handle guest coordination today. We’ll show you where WEAVV can help.
+            </p>
+
+            <!-- Reassurance Callout (Replacing the 3 cards) -->
+            <div class="closing-reassurance-box">
+              <div class="reassurance-quote-icon">“</div>
+              <p class="reassurance-statement">
+                Your guests keep chatting. Your team keeps deciding. <strong>WEAVV handles the coordination in between.</strong>
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Reduced Consultation Intake Form -->
+          <div class="closing-form-card">
+            <form class="contact-form inquiry-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="e.g. Ananya Mehra" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contact-studio">Studio / Company</label>
+                  <input type="text" id="contact-studio" class="form-input" placeholder="e.g. Vivah Luxury Weddings"
+                    required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="name@studio.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-ops">What does guest coordination look like for your team today?</label>
+                <textarea id="contact-ops" class="form-textarea"
+                  placeholder="Tell us how you currently manage flight tracking, RSVPs, dietary needs, and room lists..." rows="3"
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.35rem;">
+                See how WEAVV could fit your workflow &rarr;
+              </button>
+            </form>
+
+            <div class="form-success-state">
+              <div class="success-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h3 style="font-size:1.25rem;font-weight:600;">Thank you. We'll be in touch shortly.</h3>
+              <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.35rem;line-height:1.5;">We'll reach out directly to learn more about your workflow and show how WEAVV coordinates in the background while keeping your team in control.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       GLOBAL FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>WEAVV<span class="dot"
+              style="display:inline-block;width:6px;height:6px;background-color:var(--gold-primary);border-radius:50%;margin-left:2px;"></span>
+          </h3>
+          <p style="font-size:0.9rem;color:var(--text-inverse-muted);margin-top:0.25rem;">Guest conversations,
+            organized.</p>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#problem" class="footer-nav-link">The Problem</a></li>
+          <li><a href="#how-it-works" class="footer-nav-link">How It Works &amp; Capabilities</a></li>
+          <li><a href="#console" class="footer-nav-link">Command Center</a></li>
+          <li><a href="#contact" class="footer-nav-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 WEAVV. A WhatsApp-based guest coordination platform built for wedding planners.</p>
+        <p>Luxury Wedding Operations &amp; Guest Coordination</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       PERSISTENT CONTACT MODAL
+       ======================================================================== -->
+  <div class="contact-modal-overlay" id="contact-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="contact-modal-container">
+      <button type="button" class="modal-close-btn" aria-label="Close contact dialog">&times;</button>
+
+      <div class="eyebrow eyebrow-pill" style="margin-bottom:0.5rem;">Get In Touch</div>
+      <h3 class="section-title" style="font-size:1.65rem;margin-bottom:0.45rem;">See how WEAVV could work with your
+        team's existing workflow.</h3>
+      <p style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:1.25rem;line-height:1.5;">
+        Tell us how you currently manage guest coordination, and we'll walk you through where WEAVV could fit into your
+        operations.
+      </p>
+
+      <form class="contact-form inquiry-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="modal-name">Your Name</label>
+            <input type="text" id="modal-name" class="form-input" placeholder="e.g. Rahul Kapoor" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modal-studio">Studio / Company</label>
+            <input type="text" id="modal-studio" class="form-input" placeholder="e.g. Shaadi Studio" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="modal-email">Email Address</label>
+            <input type="email" id="modal-email" class="form-input" placeholder="rahul@shaadistudio.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modal-phone">WhatsApp Number</label>
+            <input type="tel" id="modal-phone" class="form-input" placeholder="+91 98200 00000" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modal-ops">How does your team currently manage guest coordination?</label>
+          <textarea id="modal-ops" class="form-textarea"
+            placeholder="Tell us briefly about your team's workflow and typical wedding guest scale." rows="2"
+            required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 0.35rem;">
+          Contact us
+        </button>
+      </form>
+
+      <div class="form-success-state">
+        <div class="success-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h3 style="font-size:1.25rem;font-weight:600;">Thank you. We'll be in touch shortly.</h3>
+        <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:0.35rem;line-height:1.5;">Our team will reach
+          out directly on WhatsApp to learn more about your workflow and show how WEAVV integrates into your operations.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
